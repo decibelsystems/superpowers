@@ -1,0 +1,13 @@
+{
+  "name": "superpowers",
+  "description": "Superpowers remix with sentinel-powered project tracking and reduced ceremony",
+  "version": "1.0.0",
+  "author": {
+    "name": "Decibel Systems",
+    "url": "https://github.com/decibelsystems"
+  },
+  "homepage": "https://github.com/decibelsystems/superpowers",
+  "repository": "https://github.com/decibelsystems/superpowers",
+  "license": "MIT",
+  "keywords": ["decibel", "superpowers", "sentinel", "tdd", "debugging", "workflows", "remix"]
+}

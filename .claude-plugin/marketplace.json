@@ -1,0 +1,16 @@
+{
+  "name": "decibelsystems-superpowers",
+  "description": "Decibel superpowers — workflow remix with sentinel integration",
+  "owner": {
+    "name": "Decibel Systems",
+    "url": "https://github.com/decibelsystems"
+  },
+  "plugins": [
+    {
+      "name": "superpowers",
+      "description": "Superpowers remix with sentinel-powered project tracking and reduced ceremony",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}
